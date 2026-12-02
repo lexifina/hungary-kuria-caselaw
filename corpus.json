@@ -1,5 +1,5 @@
 {
-  "corpus": "hu/kuria/caselaw",
+  "corpus": "hu/national/kuria",
   "name": "Case law: Hungary, the Kúria (Supreme Court of Hungary)",
   "language": "hu",
   "kind": "judgments",
@@ -8,7 +8,7 @@
   "record_to": "2026-11-26",
   "checked_on": "2026-11-26",
   "coverage": "52700 decisions, one file and one commit each, dated the day given.",
-  "record_note": "Court decisions, not laws: every commit is Kind: court. In-force is the day the decision was given. 4,955 protected decisions (family, child, juvenile, capacity, health, sexual-offence and restraining-order matters) are left out entirely; 0 image-only PDFs (no text layer) are left out, not OCR'd; 1,118 decisions whose text carries no readable date line are dated 31 December of the year the court lists (`In-force-basis: year only`).",
+  "record_note": "Court decisions, not laws: every commit is Kind: court. In-force is the day the decision was given. 4,955 protected decisions (family, child, juvenile, capacity, health, sexual-offence and restraining-order matters) are left out entirely; 0 image-only PDFs (no text layer) are left out, not OCR'd; 1,118 decisions whose text carries no readable date line are dated 31 December of the year the court lists (`In-force-basis: year only`). Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
   "in_force_trailer": "In-force",
   "dates": {
     "commit": "decided",
@@ -18,5 +18,6 @@
     "url": "https://eakta.birosag.hu/anonimizalt-hatarozatok",
     "updated": "2026-11-26"
   },
-  "licence": "Decisions outside copyright (Szjt. 1. § (4)); Lexifina work CC0 1.0"
+  "licence": "Decisions outside copyright (Szjt. 1. § (4)); Lexifina work CC0 1.0",
+  "path": "hungary/national/kuria/caselaw"
 }
